@@ -6,9 +6,9 @@
 class Ggui < Formula
   desc "Create, run, check and bundle ggui applications"
   homepage "https://github.com/ironpark/ggui"
-  url "https://proxy.golang.org/github.com/ironpark/ggui/cmd/ggui/@v/v0.10.0.zip"
-  version "0.10.0"
-  sha256 "7de817a3b616ae9105a066f1b7d8bbfa95b915ed830e3d017c213d005871a690"
+  url "https://proxy.golang.org/github.com/ironpark/ggui/cmd/ggui/@v/v0.10.1.zip"
+  version "0.10.1"
+  sha256 "e2cad6028ce8808b29dd897b84a672594feb5059d169b66372cb6ee5363c402d"
   license "Apache-2.0"
 
   depends_on "go"
