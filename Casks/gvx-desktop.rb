@@ -1,8 +1,8 @@
 # Written by the release workflow of github.com/ironpark/gvx-desktop; edits
 # made here are overwritten by the next release.
 cask "gvx-desktop" do
-  version "0.14.0"
-  sha256 "677957731a84b4934d3a575e9b12338e8d8f0cd1442127f88df1c59550d72eb0"
+  version "0.14.1"
+  sha256 "85101382dfe498071ccc798fa6a80511fa2adad40665803c5ba4ef02c7b91678"
 
   url "https://github.com/ironpark/gvx-desktop/releases/download/v#{version}/gvx-desktop-#{version}-macos-arm64.dmg"
   name "GVX Desktop"
