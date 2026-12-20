@@ -6,28 +6,28 @@
 class Ggrep < Formula
   desc "Fast, SIMD-accelerated drop-in replacement for ripgrep (gg CLI)"
   homepage "https://github.com/ironpark/ggrep"
-  version "0.8.2"
+  version "0.8.3"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/ironpark/ggrep/releases/download/v0.8.2/ggrep_v0.8.2_darwin_arm64.tar.gz"
-      sha256 "b091a4dc1bb2dbb614e345efe970a4867e6c7e37e4bceb101568e54167b47f02"
+      url "https://github.com/ironpark/ggrep/releases/download/v0.8.3/ggrep_v0.8.3_darwin_arm64.tar.gz"
+      sha256 "a518407bf63794cdd34a0213a4ae4f1adaed51eb1bc3ec7e19e1200877c9f0d5"
     end
     on_intel do
-      url "https://github.com/ironpark/ggrep/releases/download/v0.8.2/ggrep_v0.8.2_darwin_amd64.tar.gz"
-      sha256 "99cd694a7eebdda44315f8fd0fd3c44d45657a6b7581cf590ab04c5b89092564"
+      url "https://github.com/ironpark/ggrep/releases/download/v0.8.3/ggrep_v0.8.3_darwin_amd64.tar.gz"
+      sha256 "e306c1e92c10afb52c12c68d2e6be58eb7f0c60ed0d0469350071c08d09cd571"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ironpark/ggrep/releases/download/v0.8.2/ggrep_v0.8.2_linux_arm64.tar.gz"
-      sha256 "d9bf1808320786f3819d0cb4b71685a08456d66d865d40c8f2806c1887c9ec19"
+      url "https://github.com/ironpark/ggrep/releases/download/v0.8.3/ggrep_v0.8.3_linux_arm64.tar.gz"
+      sha256 "3fb20e57012b54e405f6347739a9ec228bfd232d7f4df4f8378be90771c91e2f"
     end
     on_intel do
-      url "https://github.com/ironpark/ggrep/releases/download/v0.8.2/ggrep_v0.8.2_linux_amd64.tar.gz"
-      sha256 "83644e2d20c3839bfddc208191a5c5aaff1238189c8b9f2a0d5961ac497416d4"
+      url "https://github.com/ironpark/ggrep/releases/download/v0.8.3/ggrep_v0.8.3_linux_amd64.tar.gz"
+      sha256 "6c549ec540f5b51f45828aa539e5363d0412017c5e42887d7194d3d4efe754ad"
     end
   end
 
@@ -42,8 +42,9 @@ class Ggrep < Formula
   def caveats
     <<~EOS
       The CLI binary is installed as `gg`.
-      To also symlink `rg` -> `gg` as a drop-in ripgrep replacement:
+      To safely link `rg` -> `gg` in ~/.local/bin (survives `brew upgrade`):
         gg --link-rg
+      (Also supports --link-fd, --link-grep, --link-find, --link-all, --link-status, --unlink-all.)
     EOS
   end
 
