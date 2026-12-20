@@ -6,28 +6,28 @@
 class Ggrep < Formula
   desc "Fast, SIMD-accelerated drop-in replacement for ripgrep (gg CLI)"
   homepage "https://github.com/ironpark/ggrep"
-  version "0.7.0"
+  version "0.8.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/ironpark/ggrep/releases/download/v0.7.0/ggrep_v0.7.0_darwin_arm64.tar.gz"
-      sha256 "bb2b02c17049df2d692aed6bd4de444d17f5a635748c1a9e963391801d263572"
+      url "https://github.com/ironpark/ggrep/releases/download/v0.8.1/ggrep_v0.8.1_darwin_arm64.tar.gz"
+      sha256 "949295165f7beaeb8e1c442773cca4eb1bd0395497ac730dea183ef67eed157f"
     end
     on_intel do
-      url "https://github.com/ironpark/ggrep/releases/download/v0.7.0/ggrep_v0.7.0_darwin_amd64.tar.gz"
-      sha256 "308582a9fda6fdab5451d3ac828346e74d0464c6c96c8babe3d0b350a0a38b8c"
+      url "https://github.com/ironpark/ggrep/releases/download/v0.8.1/ggrep_v0.8.1_darwin_amd64.tar.gz"
+      sha256 "95397729d02682cd0372e2d8956e95b1809232ff4fb84c34b5938c124f8b8df7"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ironpark/ggrep/releases/download/v0.7.0/ggrep_v0.7.0_linux_arm64.tar.gz"
-      sha256 "c68f7dfc1515fe7a542f33cafdfeb35dadae5de9a13c388c7a6bbaace199a5e1"
+      url "https://github.com/ironpark/ggrep/releases/download/v0.8.1/ggrep_v0.8.1_linux_arm64.tar.gz"
+      sha256 "39143ef3281f89052297ab2f74bc93d2e9fcbad59f45fd881b38d7f889597827"
     end
     on_intel do
-      url "https://github.com/ironpark/ggrep/releases/download/v0.7.0/ggrep_v0.7.0_linux_amd64.tar.gz"
-      sha256 "4bfc08af271d73b623f758bddea79b86cf8e052595b5ac78bc1f9ad0a67d40bd"
+      url "https://github.com/ironpark/ggrep/releases/download/v0.8.1/ggrep_v0.8.1_linux_amd64.tar.gz"
+      sha256 "81256637e688052fb197c4bd9660e0475d77a6dc9cef23994cb46ae0abfc57b5"
     end
   end
 
